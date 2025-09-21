@@ -1,0 +1,22 @@
+{
+  "timestamp": "20250920_163421",
+  "total_companies": 1,
+  "total_jobs": 0,
+  "results": [
+    {
+      "company": "Epic Games",
+      "url": "https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1",
+      "strategy_used": "failed",
+      "jobs_found": 0,
+      "jobs": [],
+      "processing_time": 17.781806230545044,
+      "errors": [
+        "HTML fetch failed: 403 Client Error: Forbidden for url: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1"
+      ],
+      "debug_info": {
+        "ats_api_jobs": 0,
+        "javascript_jobs": 0
+      }
+    }
+  ]
+}

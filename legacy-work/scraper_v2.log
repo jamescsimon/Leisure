@@ -1,0 +1,820 @@
+2025-09-20 15:27:49,552 - INFO - Starting Career Scraper V2
+2025-09-20 15:27:49,553 - INFO - Loaded 5 URLs to scrape
+2025-09-20 15:27:49,553 - INFO - Starting to scrape 5 URLs
+2025-09-20 15:27:49,554 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:27:49,554 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:27:57,351 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:27:57,352 - INFO - Found 0 Blue Origin jobs
+2025-09-20 15:27:57,352 - INFO - Found 0 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:27:57,354 - INFO - Saved 0 jobs to career_postings.json/blue_origin.json
+2025-09-20 15:28:01,416 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:28:01,417 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:28:09,017 - INFO - Parsing TikTok jobs...
+2025-09-20 15:28:09,027 - INFO - Found 3 TikTok jobs
+2025-09-20 15:28:09,028 - INFO - Found 3 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:28:09,030 - INFO - Saved 3 jobs to career_postings.json/tiktok.json
+2025-09-20 15:28:11,207 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:28:11,208 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:28:18,217 - INFO - Parsing Epic Games jobs...
+2025-09-20 15:28:18,219 - INFO - Found 11 Epic Games jobs
+2025-09-20 15:28:18,219 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:28:18,220 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 15:28:20,341 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:28:20,342 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:28:35,817 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 15:28:35,820 - INFO - Parsing Tesla jobs...
+2025-09-20 15:28:35,821 - INFO - Found 0 Tesla jobs
+2025-09-20 15:28:35,821 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:28:35,822 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 15:28:39,350 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:28:39,350 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:28:47,817 - INFO - Parsing Amazon jobs...
+2025-09-20 15:28:47,820 - INFO - Found 9 Amazon jobs
+2025-09-20 15:28:47,820 - INFO - Found 9 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:28:47,822 - INFO - Saved 9 jobs to career_postings.json/amazon.json
+2025-09-20 15:28:51,804 - INFO - Scraping completed!
+2025-09-20 15:30:46,276 - INFO - Starting Career Scraper V2
+2025-09-20 15:30:46,277 - INFO - Loaded 5 URLs to scrape
+2025-09-20 15:30:46,277 - INFO - Starting to scrape 5 URLs
+2025-09-20 15:30:46,277 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:30:46,277 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:30:54,053 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:30:54,055 - INFO - Found 0 Blue Origin jobs
+2025-09-20 15:30:54,055 - INFO - Found 0 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:30:54,056 - INFO - Saved 0 jobs to career_postings.json/blue_origin.json
+2025-09-20 15:30:58,462 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:30:58,463 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:31:05,923 - INFO - Parsing TikTok jobs...
+2025-09-20 15:31:05,936 - INFO - Found 3 TikTok jobs
+2025-09-20 15:31:05,936 - INFO - Found 3 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:31:05,938 - INFO - Saved 3 jobs to career_postings.json/tiktok.json
+2025-09-20 15:31:07,953 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:31:07,953 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:31:15,023 - INFO - Parsing Epic Games jobs...
+2025-09-20 15:31:15,024 - INFO - Found 11 Epic Games jobs
+2025-09-20 15:31:15,025 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:31:15,026 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 15:31:19,838 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:31:19,838 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:31:35,320 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 15:31:35,324 - INFO - Parsing Tesla jobs...
+2025-09-20 15:31:35,325 - INFO - Found 0 Tesla jobs
+2025-09-20 15:31:35,325 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:31:35,327 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 15:31:38,752 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:31:38,753 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:31:47,252 - INFO - Parsing Amazon jobs...
+2025-09-20 15:31:47,253 - INFO - Found 3 Amazon jobs
+2025-09-20 15:31:47,253 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:31:47,255 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 15:31:50,549 - INFO - Scraping completed!
+2025-09-20 15:32:26,094 - INFO - Starting Career Scraper V2
+2025-09-20 15:32:26,095 - INFO - Loaded 5 URLs to scrape
+2025-09-20 15:32:26,095 - INFO - Starting to scrape 5 URLs
+2025-09-20 15:32:26,096 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:32:26,096 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:32:33,957 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:32:33,960 - INFO - Found 0 Blue Origin jobs
+2025-09-20 15:32:33,961 - INFO - Found 0 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:32:33,962 - INFO - Saved 0 jobs to career_postings.json/blue_origin.json
+2025-09-20 15:32:35,993 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:32:35,994 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:32:43,420 - INFO - Parsing TikTok jobs...
+2025-09-20 15:32:43,432 - INFO - Found 1 TikTok jobs
+2025-09-20 15:32:43,432 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:32:43,433 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 15:32:46,567 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:32:46,568 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:32:53,871 - INFO - Parsing Epic Games jobs...
+2025-09-20 15:32:53,873 - INFO - Found 11 Epic Games jobs
+2025-09-20 15:32:53,873 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:32:53,874 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 15:32:58,495 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:32:58,496 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:33:14,037 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 15:33:14,041 - INFO - Parsing Tesla jobs...
+2025-09-20 15:33:14,043 - INFO - Found 0 Tesla jobs
+2025-09-20 15:33:14,043 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:33:14,047 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 15:33:17,633 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:33:17,634 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:33:23,874 - INFO - Parsing Amazon jobs...
+2025-09-20 15:33:23,875 - INFO - Found 3 Amazon jobs
+2025-09-20 15:33:23,876 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:33:23,877 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 15:33:26,564 - INFO - Scraping completed!
+2025-09-20 15:34:54,509 - INFO - Starting Career Scraper V2
+2025-09-20 15:34:54,510 - INFO - Loaded 5 URLs to scrape
+2025-09-20 15:34:54,510 - INFO - Starting to scrape 5 URLs
+2025-09-20 15:34:54,510 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:34:54,510 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:35:02,107 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:35:02,111 - INFO - Found 25 Blue Origin jobs
+2025-09-20 15:35:02,112 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:35:02,114 - INFO - Saved 25 jobs to career_postings.json/blue_origin.json
+2025-09-20 15:35:04,197 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:35:04,198 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:35:11,779 - INFO - Parsing TikTok jobs...
+2025-09-20 15:35:11,791 - INFO - Found 1 TikTok jobs
+2025-09-20 15:35:11,792 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:35:11,794 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 15:35:13,819 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:35:13,819 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:35:21,348 - INFO - Parsing Epic Games jobs...
+2025-09-20 15:35:21,350 - INFO - Found 11 Epic Games jobs
+2025-09-20 15:35:21,351 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:35:21,352 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 15:35:23,820 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:35:23,820 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:35:39,260 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 15:35:39,267 - INFO - Parsing Tesla jobs...
+2025-09-20 15:35:39,267 - INFO - Found 0 Tesla jobs
+2025-09-20 15:35:39,268 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:35:39,269 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 15:35:43,995 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:35:43,997 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:35:50,305 - INFO - Parsing Amazon jobs...
+2025-09-20 15:35:50,306 - INFO - Found 3 Amazon jobs
+2025-09-20 15:35:50,306 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:35:50,308 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 15:35:52,726 - INFO - Scraping completed!
+2025-09-20 15:36:54,732 - INFO - Starting Career Scraper V2
+2025-09-20 15:36:54,733 - INFO - Loaded 5 URLs to scrape
+2025-09-20 15:36:54,733 - INFO - Starting to scrape 5 URLs
+2025-09-20 15:36:54,733 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:36:54,733 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:37:02,336 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:37:02,340 - INFO - Found 25 Blue Origin jobs
+2025-09-20 15:37:02,340 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:37:02,340 - INFO - Checking for page 2: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:37:02,341 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:37:07,935 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:37:07,936 - INFO - Found 3 Blue Origin jobs
+2025-09-20 15:37:07,937 - INFO - Found 3 additional jobs on page 2
+2025-09-20 15:37:07,938 - INFO - Saved 28 jobs to career_postings.json/blue_origin.json
+2025-09-20 15:37:10,994 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:37:10,994 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:37:17,881 - INFO - Parsing TikTok jobs...
+2025-09-20 15:37:17,892 - INFO - Found 1 TikTok jobs
+2025-09-20 15:37:17,893 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:37:17,905 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 15:37:22,133 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:37:22,133 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:37:29,209 - INFO - Parsing Epic Games jobs...
+2025-09-20 15:37:29,211 - INFO - Found 11 Epic Games jobs
+2025-09-20 15:37:29,211 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:37:29,213 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 15:37:31,297 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:37:31,297 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:37:46,896 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 15:37:46,900 - INFO - Parsing Tesla jobs...
+2025-09-20 15:37:46,900 - INFO - Found 0 Tesla jobs
+2025-09-20 15:37:46,900 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:37:46,902 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 15:37:49,223 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:37:49,224 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:37:55,711 - INFO - Parsing Amazon jobs...
+2025-09-20 15:37:55,713 - INFO - Found 3 Amazon jobs
+2025-09-20 15:37:55,713 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:37:55,714 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 15:38:00,623 - INFO - Scraping completed!
+2025-09-20 15:38:26,566 - INFO - Starting Career Scraper V2
+2025-09-20 15:38:26,577 - INFO - Loaded 5 URLs to scrape
+2025-09-20 15:38:26,578 - INFO - Starting to scrape 5 URLs
+2025-09-20 15:38:26,578 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:38:26,578 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:38:34,333 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:38:34,337 - INFO - Found 25 Blue Origin jobs
+2025-09-20 15:38:34,338 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:38:34,338 - INFO - Checking for page 2: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:38:34,338 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:38:40,116 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:38:40,118 - INFO - Found 3 Blue Origin jobs
+2025-09-20 15:38:40,119 - INFO - Found 3 additional jobs on page 2
+2025-09-20 15:38:40,121 - INFO - Saved 28 jobs to career_postings.json/blue_origin.json
+2025-09-20 15:38:44,273 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:38:44,274 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:38:51,338 - INFO - Parsing TikTok jobs...
+2025-09-20 15:38:51,352 - INFO - Found 1 TikTok jobs
+2025-09-20 15:38:51,361 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:38:51,364 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 15:38:53,490 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:38:53,490 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:39:00,622 - INFO - Parsing Epic Games jobs...
+2025-09-20 15:39:00,625 - INFO - Found 11 Epic Games jobs
+2025-09-20 15:39:00,625 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:39:00,626 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 15:39:05,485 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:39:05,486 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:39:20,709 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 15:39:20,711 - INFO - Parsing Tesla jobs...
+2025-09-20 15:39:20,711 - INFO - Found 0 Tesla jobs
+2025-09-20 15:39:20,711 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:39:20,712 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 15:39:25,447 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:39:25,447 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:39:31,778 - INFO - Parsing Amazon jobs...
+2025-09-20 15:39:31,779 - INFO - Found 3 Amazon jobs
+2025-09-20 15:39:31,779 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:39:31,780 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 15:39:35,563 - INFO - Scraping completed!
+2025-09-20 15:40:55,192 - INFO - Starting Career Scraper V2
+2025-09-20 15:40:55,192 - INFO - Loaded 5 URLs to scrape
+2025-09-20 15:40:55,193 - INFO - Starting to scrape 5 URLs
+2025-09-20 15:40:55,193 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:40:55,193 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:41:03,013 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:41:03,018 - INFO - Found 25 Blue Origin jobs
+2025-09-20 15:41:03,018 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:41:03,018 - INFO - Checking for page 2: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:41:03,018 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:41:08,602 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:41:08,603 - INFO - Found 3 Blue Origin jobs
+2025-09-20 15:41:08,603 - INFO - Found 3 additional jobs on page 2
+2025-09-20 15:41:08,605 - INFO - Saved 28 jobs to career_postings.json/blue_origin.json
+2025-09-20 15:41:12,375 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:41:12,376 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:41:19,084 - INFO - Parsing TikTok jobs...
+2025-09-20 15:41:19,096 - INFO - Found 1 TikTok jobs
+2025-09-20 15:41:19,097 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:41:19,098 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 15:41:21,991 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:41:21,992 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:41:29,038 - INFO - Parsing Epic Games jobs...
+2025-09-20 15:41:29,039 - INFO - Found 11 Epic Games jobs
+2025-09-20 15:41:29,039 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:41:29,040 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 15:41:32,254 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:41:32,255 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:41:47,720 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 15:41:47,724 - INFO - Parsing Tesla jobs...
+2025-09-20 15:41:47,724 - INFO - Found 0 Tesla jobs
+2025-09-20 15:41:47,724 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:41:47,726 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 15:41:52,335 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:41:52,335 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:41:58,958 - INFO - Parsing Amazon jobs...
+2025-09-20 15:41:58,959 - INFO - Found 3 Amazon jobs
+2025-09-20 15:41:58,959 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:41:58,960 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 15:42:02,815 - INFO - Scraping completed!
+2025-09-20 15:42:31,194 - INFO - Starting Career Scraper V2
+2025-09-20 15:42:31,195 - INFO - Loaded 5 URLs to scrape
+2025-09-20 15:42:31,195 - INFO - Starting to scrape 5 URLs
+2025-09-20 15:42:31,196 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:42:31,196 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:42:40,019 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:42:40,023 - INFO - Found 25 Blue Origin jobs
+2025-09-20 15:42:40,023 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:42:40,023 - INFO - Checking for page 2: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:42:40,023 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:42:45,569 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:42:45,570 - INFO - Found 3 Blue Origin jobs
+2025-09-20 15:42:45,571 - INFO - Found 3 additional jobs on page 2
+2025-09-20 15:42:45,573 - INFO - Saved 28 jobs to career_postings.json/blue_origin.json
+2025-09-20 15:42:47,876 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:42:47,876 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:42:55,556 - INFO - Parsing TikTok jobs...
+2025-09-20 15:42:55,569 - INFO - Found 1 TikTok jobs
+2025-09-20 15:42:55,569 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:42:55,572 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 15:42:59,658 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:42:59,658 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:43:07,335 - INFO - Parsing Epic Games jobs...
+2025-09-20 15:43:07,336 - INFO - Found 11 Epic Games jobs
+2025-09-20 15:43:07,337 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:43:07,338 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 15:43:10,859 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:43:10,860 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:43:26,305 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 15:43:26,308 - INFO - Parsing Tesla jobs...
+2025-09-20 15:43:26,308 - INFO - Found 0 Tesla jobs
+2025-09-20 15:43:26,309 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:43:26,310 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 15:43:29,427 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:43:29,427 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:43:36,156 - INFO - Parsing Amazon jobs...
+2025-09-20 15:43:36,157 - INFO - Found 3 Amazon jobs
+2025-09-20 15:43:36,157 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:43:36,159 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 15:43:40,052 - INFO - Scraping completed!
+2025-09-20 15:43:57,986 - INFO - Starting Career Scraper V2
+2025-09-20 15:43:57,989 - INFO - Loaded 5 URLs to scrape
+2025-09-20 15:43:57,989 - INFO - Starting to scrape 5 URLs
+2025-09-20 15:43:57,990 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:43:57,990 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:44:05,954 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:44:05,957 - INFO - Found 25 Blue Origin jobs
+2025-09-20 15:44:05,957 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:44:05,957 - INFO - Checking for page 2: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:44:05,958 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:44:11,412 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:44:11,414 - INFO - Found 3 Blue Origin jobs
+2025-09-20 15:44:11,414 - INFO - Found 3 additional jobs on page 2
+2025-09-20 15:44:11,415 - INFO - Saved 28 jobs to career_postings.json/blue_origin.json
+2025-09-20 15:44:15,444 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:44:15,444 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:44:22,665 - INFO - Parsing TikTok jobs...
+2025-09-20 15:44:22,677 - INFO - Found 1 TikTok jobs
+2025-09-20 15:44:22,678 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:44:22,679 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 15:44:25,469 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:44:25,469 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:44:32,503 - INFO - Parsing Epic Games jobs...
+2025-09-20 15:44:32,504 - INFO - Found 11 Epic Games jobs
+2025-09-20 15:44:32,505 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:44:32,506 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 15:44:34,762 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:44:34,763 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:44:50,232 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 15:44:50,236 - INFO - Parsing Tesla jobs...
+2025-09-20 15:44:50,237 - INFO - Found 0 Tesla jobs
+2025-09-20 15:44:50,237 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:44:50,239 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 15:44:54,161 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:44:54,162 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:45:00,502 - INFO - Parsing Amazon jobs...
+2025-09-20 15:45:00,503 - INFO - Found 3 Amazon jobs
+2025-09-20 15:45:00,503 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:45:00,505 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 15:45:02,728 - INFO - Scraping completed!
+2025-09-20 15:45:21,026 - INFO - Starting Career Scraper V2
+2025-09-20 15:45:21,027 - INFO - Loaded 5 URLs to scrape
+2025-09-20 15:45:21,028 - INFO - Starting to scrape 5 URLs
+2025-09-20 15:45:21,028 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:45:21,028 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:45:28,828 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:45:28,831 - INFO - Found 25 Blue Origin jobs
+2025-09-20 15:45:28,832 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:45:28,832 - INFO - Checking for page 2: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:45:28,832 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:45:34,443 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:45:34,444 - INFO - Found 3 Blue Origin jobs
+2025-09-20 15:45:34,445 - INFO - Found 3 additional jobs on page 2
+2025-09-20 15:45:34,446 - INFO - Saved 28 jobs to career_postings.json/blue_origin.json
+2025-09-20 15:45:39,397 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:45:39,398 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:45:46,107 - INFO - Parsing TikTok jobs...
+2025-09-20 15:45:46,119 - INFO - Found 1 TikTok jobs
+2025-09-20 15:45:46,119 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:45:46,120 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 15:45:48,369 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:45:48,370 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:45:55,772 - INFO - Parsing Epic Games jobs...
+2025-09-20 15:45:55,773 - INFO - Found 11 Epic Games jobs
+2025-09-20 15:45:55,774 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:45:55,775 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 15:45:57,963 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:45:57,964 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:46:13,332 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 15:46:13,335 - INFO - Parsing Tesla jobs...
+2025-09-20 15:46:13,336 - INFO - Found 0 Tesla jobs
+2025-09-20 15:46:13,336 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:46:13,353 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 15:46:17,001 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:46:17,002 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:46:23,269 - INFO - Parsing Amazon jobs...
+2025-09-20 15:46:23,270 - INFO - Found 3 Amazon jobs
+2025-09-20 15:46:23,270 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:46:23,271 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 15:46:27,334 - INFO - Scraping completed!
+2025-09-20 15:46:47,257 - INFO - Starting Career Scraper V2
+2025-09-20 15:46:47,258 - INFO - Loaded 5 URLs to scrape
+2025-09-20 15:46:47,258 - INFO - Starting to scrape 5 URLs
+2025-09-20 15:46:47,259 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:46:47,259 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:46:55,815 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:46:55,819 - INFO - Found 25 Blue Origin jobs
+2025-09-20 15:46:55,819 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:46:55,819 - INFO - Checking for page 2: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:46:55,819 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:47:01,331 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:47:01,332 - INFO - Found 3 Blue Origin jobs
+2025-09-20 15:47:01,332 - INFO - Found 3 additional jobs on page 2
+2025-09-20 15:47:01,334 - INFO - Saved 28 jobs to career_postings.json/blue_origin.json
+2025-09-20 15:47:04,269 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:47:04,270 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:47:11,678 - INFO - Parsing TikTok jobs...
+2025-09-20 15:47:11,688 - INFO - Found 1 TikTok jobs
+2025-09-20 15:47:11,689 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:47:11,690 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 15:47:14,971 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:47:14,972 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:47:21,954 - INFO - Parsing Epic Games jobs...
+2025-09-20 15:47:21,955 - INFO - Found 11 Epic Games jobs
+2025-09-20 15:47:21,955 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:47:21,957 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 15:47:26,629 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:47:26,629 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:47:42,099 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 15:47:42,102 - INFO - Parsing Tesla jobs...
+2025-09-20 15:47:42,102 - INFO - Found 0 Tesla jobs
+2025-09-20 15:47:42,102 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:47:42,103 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 15:47:46,120 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:47:46,120 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:47:52,425 - INFO - Parsing Amazon jobs...
+2025-09-20 15:47:52,426 - INFO - Found 3 Amazon jobs
+2025-09-20 15:47:52,427 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:47:52,428 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 15:47:57,254 - INFO - Scraping completed!
+2025-09-20 15:48:32,611 - INFO - Starting Career Scraper V2
+2025-09-20 15:48:32,612 - INFO - Loaded 5 URLs to scrape
+2025-09-20 15:48:32,612 - INFO - Starting to scrape 5 URLs
+2025-09-20 15:48:32,612 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:48:32,612 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:48:41,097 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:48:41,101 - INFO - Found 25 Blue Origin jobs
+2025-09-20 15:48:41,101 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:48:41,101 - INFO - Checking for page 2: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:48:41,101 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:48:46,701 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:48:46,703 - INFO - Found 3 Blue Origin jobs
+2025-09-20 15:48:46,703 - INFO - Found 3 additional jobs on page 2
+2025-09-20 15:48:46,705 - INFO - Saved 28 jobs to career_postings.json/blue_origin.json
+2025-09-20 15:48:50,993 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:48:50,994 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:48:57,715 - INFO - Parsing TikTok jobs...
+2025-09-20 15:48:57,726 - INFO - Found 1 TikTok jobs
+2025-09-20 15:48:57,727 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:48:57,728 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 15:49:02,082 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:49:02,082 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:49:09,328 - INFO - Parsing Epic Games jobs...
+2025-09-20 15:49:09,330 - INFO - Found 11 Epic Games jobs
+2025-09-20 15:49:09,330 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:49:09,332 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 15:49:12,123 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:49:12,124 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:49:27,680 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 15:49:27,683 - INFO - Parsing Tesla jobs...
+2025-09-20 15:49:27,683 - INFO - Found 0 Tesla jobs
+2025-09-20 15:49:27,683 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:49:27,685 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 15:49:29,824 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:49:29,824 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:49:36,141 - INFO - Parsing Amazon jobs...
+2025-09-20 15:49:36,142 - INFO - Found 3 Amazon jobs
+2025-09-20 15:49:36,142 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:49:36,144 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 15:49:40,581 - INFO - Scraping completed!
+2025-09-20 15:53:29,743 - INFO - Starting Career Scraper V2
+2025-09-20 15:53:29,744 - INFO - Loaded 5 URLs to scrape
+2025-09-20 15:53:29,745 - INFO - Starting to scrape 5 URLs
+2025-09-20 15:53:29,745 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:53:29,745 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:53:37,497 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:53:37,501 - INFO - Found 25 Blue Origin jobs
+2025-09-20 15:53:37,502 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:53:37,502 - INFO - Checking for page 2: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:53:37,502 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:53:43,018 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:53:43,020 - INFO - Found 3 Blue Origin jobs
+2025-09-20 15:53:43,020 - INFO - Found 3 additional jobs on page 2
+2025-09-20 15:53:43,021 - INFO - Saved 28 jobs to career_postings.json/blue_origin.json
+2025-09-20 15:53:47,837 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:53:47,837 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:53:54,698 - INFO - Parsing TikTok jobs...
+2025-09-20 15:53:54,708 - INFO - Found 1 TikTok jobs
+2025-09-20 15:53:54,708 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:53:54,709 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 15:53:57,483 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:53:57,484 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:54:04,808 - INFO - Parsing Epic Games jobs...
+2025-09-20 15:54:04,809 - INFO - Found 11 Epic Games jobs
+2025-09-20 15:54:04,809 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:54:04,810 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 15:54:07,134 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:54:07,135 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:54:22,606 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 15:54:22,609 - INFO - Parsing Tesla jobs...
+2025-09-20 15:54:22,610 - INFO - Found 0 Tesla jobs
+2025-09-20 15:54:22,610 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:54:22,611 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 15:54:24,852 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:54:24,852 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:54:31,207 - INFO - Parsing Amazon jobs...
+2025-09-20 15:54:31,208 - INFO - Found 3 Amazon jobs
+2025-09-20 15:54:31,208 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:54:31,210 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 15:54:33,792 - INFO - Scraping completed!
+2025-09-20 15:55:09,960 - INFO - Starting Career Scraper V2
+2025-09-20 15:55:09,961 - INFO - Loaded 5 URLs to scrape
+2025-09-20 15:55:09,962 - INFO - Starting to scrape 5 URLs
+2025-09-20 15:55:09,962 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:55:09,962 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:55:17,942 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:55:17,952 - INFO - Found 25 Blue Origin jobs
+2025-09-20 15:55:17,953 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:55:17,953 - INFO - Checking for page 2: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:55:17,953 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:55:23,636 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:55:23,639 - INFO - Found 3 Blue Origin jobs
+2025-09-20 15:55:23,640 - INFO - Found 3 additional jobs on page 2
+2025-09-20 15:55:23,654 - INFO - Saved 28 jobs to career_postings.json/blue_origin.json
+2025-09-20 15:55:27,423 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:55:27,424 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:55:34,617 - INFO - Parsing TikTok jobs...
+2025-09-20 15:55:34,631 - INFO - Found 1 TikTok jobs
+2025-09-20 15:55:34,631 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:55:34,634 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 15:55:39,552 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:55:39,552 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:55:46,687 - INFO - Parsing Epic Games jobs...
+2025-09-20 15:55:46,706 - INFO - Found 11 Epic Games jobs
+2025-09-20 15:55:46,706 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:55:46,732 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 15:55:50,304 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:55:50,304 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:56:06,092 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 15:56:06,095 - INFO - Parsing Tesla jobs...
+2025-09-20 15:56:06,096 - INFO - Found 0 Tesla jobs
+2025-09-20 15:56:06,096 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:56:06,097 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 15:56:09,845 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:56:09,846 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:56:16,298 - INFO - Parsing Amazon jobs...
+2025-09-20 15:56:16,300 - INFO - Found 3 Amazon jobs
+2025-09-20 15:56:16,300 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:56:16,302 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 15:56:19,344 - INFO - Scraping completed!
+2025-09-20 15:57:23,173 - INFO - Starting Career Scraper V2
+2025-09-20 15:57:23,174 - INFO - Loaded 5 URLs to scrape
+2025-09-20 15:57:23,174 - INFO - Starting to scrape 5 URLs
+2025-09-20 15:57:23,175 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:57:23,175 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:57:30,995 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:57:31,007 - INFO - Found 25 Blue Origin jobs
+2025-09-20 15:57:31,007 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:57:31,007 - INFO - Checking for page 2: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:57:31,007 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:57:36,636 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:57:36,641 - INFO - Found 3 Blue Origin jobs
+2025-09-20 15:57:36,641 - INFO - Found 3 additional jobs on page 2
+2025-09-20 15:57:36,656 - INFO - Saved 28 jobs to career_postings.json/blue_origin.json
+2025-09-20 15:57:38,979 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:57:38,980 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:57:46,633 - INFO - Parsing TikTok jobs...
+2025-09-20 15:57:46,646 - INFO - Found 1 TikTok jobs
+2025-09-20 15:57:46,647 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:57:46,648 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 15:57:50,837 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:57:50,837 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:57:57,908 - INFO - Parsing Epic Games jobs...
+2025-09-20 15:57:57,924 - INFO - Found 11 Epic Games jobs
+2025-09-20 15:57:57,924 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:57:57,927 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 15:58:02,484 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:58:02,485 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:58:17,876 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 15:58:17,879 - INFO - Parsing Tesla jobs...
+2025-09-20 15:58:17,880 - INFO - Found 0 Tesla jobs
+2025-09-20 15:58:17,880 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:58:17,881 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 15:58:20,526 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:58:20,526 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:58:26,787 - INFO - Parsing Amazon jobs...
+2025-09-20 15:58:26,789 - INFO - Found 3 Amazon jobs
+2025-09-20 15:58:26,789 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:58:26,791 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 15:58:28,977 - INFO - Scraping completed!
+2025-09-20 15:58:50,156 - INFO - Starting Career Scraper V2
+2025-09-20 15:58:50,157 - INFO - Loaded 5 URLs to scrape
+2025-09-20 15:58:50,157 - INFO - Starting to scrape 5 URLs
+2025-09-20 15:58:50,157 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:58:50,157 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:58:57,718 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:58:57,730 - INFO - Found 25 Blue Origin jobs
+2025-09-20 15:58:57,730 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 15:58:57,730 - INFO - Checking for page 2: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:58:57,731 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 15:59:03,300 - INFO - Parsing Blue Origin jobs...
+2025-09-20 15:59:03,302 - INFO - Found 3 Blue Origin jobs
+2025-09-20 15:59:03,303 - INFO - Found 3 additional jobs on page 2
+2025-09-20 15:59:03,305 - INFO - Saved 28 jobs to career_postings.json/blue_origin.json
+2025-09-20 15:59:05,907 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:59:05,908 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:59:13,150 - INFO - Parsing TikTok jobs...
+2025-09-20 15:59:13,161 - INFO - Found 1 TikTok jobs
+2025-09-20 15:59:13,161 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 15:59:13,163 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 15:59:16,077 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:59:16,077 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:59:23,524 - INFO - Parsing Epic Games jobs...
+2025-09-20 15:59:23,543 - INFO - Found 11 Epic Games jobs
+2025-09-20 15:59:23,543 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 15:59:23,556 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 15:59:27,995 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:59:27,996 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:59:43,374 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 15:59:43,376 - INFO - Parsing Tesla jobs...
+2025-09-20 15:59:43,377 - INFO - Found 0 Tesla jobs
+2025-09-20 15:59:43,377 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 15:59:43,378 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 15:59:46,377 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:59:46,377 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:59:52,683 - INFO - Parsing Amazon jobs...
+2025-09-20 15:59:52,685 - INFO - Found 3 Amazon jobs
+2025-09-20 15:59:52,686 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 15:59:52,687 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 15:59:57,591 - INFO - Scraping completed!
+2025-09-20 16:00:32,460 - INFO - Starting Career Scraper V2
+2025-09-20 16:00:32,461 - INFO - Loaded 5 URLs to scrape
+2025-09-20 16:00:32,461 - INFO - Starting to scrape 5 URLs
+2025-09-20 16:00:32,461 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:00:32,462 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:00:40,317 - INFO - Parsing Blue Origin jobs...
+2025-09-20 16:00:40,331 - INFO - Found 25 Blue Origin jobs
+2025-09-20 16:00:40,331 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:00:40,331 - INFO - Checking for page 2: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 16:00:40,331 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 16:00:45,933 - INFO - Parsing Blue Origin jobs...
+2025-09-20 16:00:45,936 - INFO - Found 3 Blue Origin jobs
+2025-09-20 16:00:45,937 - INFO - Found 3 additional jobs on page 2
+2025-09-20 16:00:45,939 - INFO - Saved 28 jobs to career_postings.json/blue_origin.json
+2025-09-20 16:00:50,554 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:00:50,555 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:01:03,768 - INFO - Parsing TikTok jobs...
+2025-09-20 16:01:03,780 - INFO - Found 1 TikTok jobs
+2025-09-20 16:01:03,780 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:01:03,782 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 16:01:06,590 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:01:06,590 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:01:13,401 - INFO - Parsing Epic Games jobs...
+2025-09-20 16:01:13,420 - INFO - Found 11 Epic Games jobs
+2025-09-20 16:01:13,420 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:01:13,422 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 16:01:16,492 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:01:16,493 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:01:31,955 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 16:01:31,957 - INFO - Parsing Tesla jobs...
+2025-09-20 16:01:31,958 - INFO - Found 0 Tesla jobs
+2025-09-20 16:01:31,958 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:01:31,959 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 16:01:36,051 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:01:36,051 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:01:42,318 - INFO - Parsing Amazon jobs...
+2025-09-20 16:01:42,321 - INFO - Found 3 Amazon jobs
+2025-09-20 16:01:42,322 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:01:42,323 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 16:01:46,176 - INFO - Scraping completed!
+2025-09-20 16:02:35,279 - INFO - Starting Career Scraper V2
+2025-09-20 16:02:35,280 - INFO - Loaded 5 URLs to scrape
+2025-09-20 16:02:35,280 - INFO - Starting to scrape 5 URLs
+2025-09-20 16:02:35,281 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:02:35,281 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:02:43,225 - INFO - Parsing Blue Origin jobs...
+2025-09-20 16:02:43,240 - INFO - Found 25 Blue Origin jobs
+2025-09-20 16:02:43,240 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:02:43,241 - INFO - Checking for page 2: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 16:02:43,241 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 16:02:48,769 - INFO - Parsing Blue Origin jobs...
+2025-09-20 16:02:48,771 - INFO - Found 3 Blue Origin jobs
+2025-09-20 16:02:48,772 - INFO - Found 3 additional jobs on page 2
+2025-09-20 16:02:48,773 - INFO - Saved 28 jobs to career_postings.json/blue_origin.json
+2025-09-20 16:02:52,526 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:02:52,526 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:02:59,379 - INFO - Parsing TikTok jobs...
+2025-09-20 16:02:59,391 - INFO - Found 1 TikTok jobs
+2025-09-20 16:02:59,391 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:02:59,393 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 16:03:02,259 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:03:02,260 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:03:08,955 - INFO - Parsing Epic Games jobs...
+2025-09-20 16:03:08,974 - INFO - Found 11 Epic Games jobs
+2025-09-20 16:03:08,974 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:03:08,977 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 16:03:11,885 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:03:11,885 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:03:27,277 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 16:03:27,280 - INFO - Parsing Tesla jobs...
+2025-09-20 16:03:27,280 - INFO - Found 0 Tesla jobs
+2025-09-20 16:03:27,281 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:03:27,282 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 16:03:30,410 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:03:30,411 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:03:36,736 - INFO - Parsing Amazon jobs...
+2025-09-20 16:03:36,738 - INFO - Found 3 Amazon jobs
+2025-09-20 16:03:36,738 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:03:36,740 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 16:03:38,906 - INFO - Scraping completed!
+2025-09-20 16:03:54,539 - INFO - Starting Career Scraper V2
+2025-09-20 16:03:54,540 - INFO - Loaded 5 URLs to scrape
+2025-09-20 16:03:54,540 - INFO - Starting to scrape 5 URLs
+2025-09-20 16:03:54,540 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:03:54,540 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:04:02,091 - INFO - Parsing Blue Origin jobs...
+2025-09-20 16:04:02,103 - INFO - Found 25 Blue Origin jobs
+2025-09-20 16:04:02,103 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:04:02,103 - INFO - Checking for page 2: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 16:04:02,103 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 16:04:07,671 - INFO - Parsing Blue Origin jobs...
+2025-09-20 16:04:07,674 - INFO - Found 3 Blue Origin jobs
+2025-09-20 16:04:07,674 - INFO - Found 3 additional jobs on page 2
+2025-09-20 16:04:07,676 - INFO - Saved 28 jobs to career_postings.json/blue_origin.json
+2025-09-20 16:04:09,833 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:04:09,834 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:04:17,325 - INFO - Parsing TikTok jobs...
+2025-09-20 16:04:17,337 - INFO - Found 1 TikTok jobs
+2025-09-20 16:04:17,337 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:04:17,339 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 16:04:21,051 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:04:21,051 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:04:27,904 - INFO - Parsing Epic Games jobs...
+2025-09-20 16:04:27,922 - INFO - Found 11 Epic Games jobs
+2025-09-20 16:04:27,922 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:04:27,925 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 16:04:31,388 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:04:31,388 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:04:46,794 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 16:04:46,796 - INFO - Parsing Tesla jobs...
+2025-09-20 16:04:46,797 - INFO - Found 0 Tesla jobs
+2025-09-20 16:04:46,797 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:04:46,798 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 16:04:48,975 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:04:48,975 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:04:55,265 - INFO - Parsing Amazon jobs...
+2025-09-20 16:04:55,267 - INFO - Found 3 Amazon jobs
+2025-09-20 16:04:55,275 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:04:55,276 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 16:04:58,568 - INFO - Scraping completed!
+2025-09-20 16:05:13,292 - INFO - Starting Career Scraper V2
+2025-09-20 16:05:13,292 - INFO - Loaded 5 URLs to scrape
+2025-09-20 16:05:13,293 - INFO - Starting to scrape 5 URLs
+2025-09-20 16:05:13,293 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:05:13,293 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:05:22,141 - INFO - Parsing Blue Origin jobs...
+2025-09-20 16:05:22,151 - INFO - Found 25 Blue Origin jobs
+2025-09-20 16:05:22,152 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:05:22,152 - INFO - Checking for page 2: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 16:05:22,152 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 16:05:27,694 - INFO - Parsing Blue Origin jobs...
+2025-09-20 16:05:27,697 - INFO - Found 3 Blue Origin jobs
+2025-09-20 16:05:27,697 - INFO - Found 3 additional jobs on page 2
+2025-09-20 16:05:27,699 - INFO - Saved 28 jobs to career_postings.json/blue_origin.json
+2025-09-20 16:05:31,612 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:05:31,612 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:05:38,815 - INFO - Parsing TikTok jobs...
+2025-09-20 16:05:38,826 - INFO - Found 1 TikTok jobs
+2025-09-20 16:05:38,827 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:05:38,828 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 16:05:41,472 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:05:41,472 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:05:49,145 - INFO - Parsing Epic Games jobs...
+2025-09-20 16:05:49,163 - INFO - Found 11 Epic Games jobs
+2025-09-20 16:05:49,164 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:05:49,166 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 16:05:51,192 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:05:51,192 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:06:06,650 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 16:06:06,653 - INFO - Parsing Tesla jobs...
+2025-09-20 16:06:06,654 - INFO - Found 0 Tesla jobs
+2025-09-20 16:06:06,654 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:06:06,655 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 16:06:08,870 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:06:08,871 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:06:15,971 - INFO - Parsing Amazon jobs...
+2025-09-20 16:06:15,973 - INFO - Found 3 Amazon jobs
+2025-09-20 16:06:15,973 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:06:15,974 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 16:06:20,943 - INFO - Scraping completed!
+2025-09-20 16:31:12,547 - INFO - Starting Career Scraper V2
+2025-09-20 16:31:12,548 - INFO - Loaded 5 URLs to scrape
+2025-09-20 16:31:12,548 - INFO - Starting to scrape 5 URLs
+2025-09-20 16:31:12,548 - INFO - Scraping URL 1/5: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:31:12,548 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:31:20,331 - INFO - Parsing Blue Origin jobs...
+2025-09-20 16:31:20,342 - INFO - Found 25 Blue Origin jobs
+2025-09-20 16:31:20,343 - INFO - Found 25 jobs on https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:31:20,343 - INFO - Checking for page 2: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 16:31:20,343 - INFO - Scraping with Selenium: https://www.blueorigin.com/careers/search?employmentType=Intern&page=2
+2025-09-20 16:31:25,996 - INFO - Parsing Blue Origin jobs...
+2025-09-20 16:31:25,998 - INFO - Found 3 Blue Origin jobs
+2025-09-20 16:31:25,999 - INFO - Found 3 additional jobs on page 2
+2025-09-20 16:31:26,000 - INFO - Saved 28 jobs to career_postings.json/blue_origin.json
+2025-09-20 16:31:29,706 - INFO - Scraping URL 2/5: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:31:29,706 - INFO - Scraping with Selenium: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:31:36,539 - INFO - Parsing TikTok jobs...
+2025-09-20 16:31:36,551 - INFO - Found 1 TikTok jobs
+2025-09-20 16:31:36,552 - INFO - Found 1 jobs on https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:31:36,553 - INFO - Saved 1 jobs to career_postings.json/tiktok.json
+2025-09-20 16:31:40,885 - INFO - Scraping URL 3/5: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:31:40,885 - INFO - Scraping with Selenium: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:31:47,865 - INFO - Parsing Epic Games jobs...
+2025-09-20 16:31:47,883 - INFO - Found 11 Epic Games jobs
+2025-09-20 16:31:47,883 - INFO - Found 11 jobs on https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:31:47,886 - INFO - Saved 11 jobs to career_postings.json/epic_games.json
+2025-09-20 16:31:50,665 - INFO - Scraping URL 4/5: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:31:50,668 - INFO - Scraping with Selenium: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:32:06,103 - WARNING - No job listings found on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern, continuing anyway
+2025-09-20 16:32:06,106 - INFO - Parsing Tesla jobs...
+2025-09-20 16:32:06,107 - INFO - Found 0 Tesla jobs
+2025-09-20 16:32:06,107 - INFO - Found 0 jobs on https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:32:06,108 - INFO - Saved 0 jobs to career_postings.json/tesla.json
+2025-09-20 16:32:08,730 - INFO - Scraping URL 5/5: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:32:08,730 - INFO - Scraping with Selenium: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:32:15,038 - INFO - Parsing Amazon jobs...
+2025-09-20 16:32:15,040 - INFO - Found 3 Amazon jobs
+2025-09-20 16:32:15,040 - INFO - Found 3 jobs on https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:32:15,042 - INFO - Saved 3 jobs to career_postings.json/amazon.json
+2025-09-20 16:32:19,319 - INFO - Scraping completed!

@@ -1,0 +1,27 @@
+{
+  "all_career_postings": [
+    {
+      "url": "https://amazon.jobs/en/jobs/3083424/jr-software-development-engineer-tempe-az-jr-developer-program",
+      "job_title": "Jr. Software Development Engineer - Tempe, AZ, Jr. Developer Program",
+      "company": "Amazon",
+      "location": "Tempe, AZ",
+      "raw_content": "<div class=\"info first col-12 col-md-8\"><h3 class=\"job-title\"><a class=\"job-link\" href=\"/en/jobs/3083424/jr-software-development-engineer-tempe-az-jr-developer-program\">Jr. Software Development Engineer - Tempe, AZ, Jr. Developer Program</a></h3><div class=\"location-and-id d-inline-flex flex-row flex-wrap\" style=\"gap: 8px 16px;\"><span class=\"d-inline-flex flex-row flex-wrap mr-1\" style=\"gap: 8px 16px;\"><legend class=\"d-none\">Locations</legend><ul class=\"list-unstyled m-0 d-inline-flex flex-row flex-wrap\" style=\"gap: 8px 16px;\"><li class=\"text-nowrap\">Tempe, AZ, USA</li><li>|</li><li>Job ID: 3083424</li></ul></span></div></div>"
+    },
+    {
+      "url": "https://amazon.jobs/en/jobs/2847837/jr-software-development-engineer-santa-cruz-ca-jr-developer-program",
+      "job_title": "Jr. Software Development Engineer - Santa Cruz, CA, Jr. Developer Program",
+      "company": "Amazon",
+      "location": "Santa Cruz, CA",
+      "raw_content": "<div class=\"info first col-12 col-md-8\"><h3 class=\"job-title\"><a class=\"job-link\" href=\"/en/jobs/2847837/jr-software-development-engineer-santa-cruz-ca-jr-developer-program\">Jr. Software Development Engineer - Santa Cruz, CA, Jr. Developer Program</a></h3><div class=\"location-and-id d-inline-flex flex-row flex-wrap\" style=\"gap: 8px 16px;\"><span class=\"d-inline-flex flex-row flex-wrap mr-1\" style=\"gap: 8px 16px;\"><legend class=\"d-none\">Locations</legend><ul class=\"list-unstyled m-0 d-inline-flex flex-row flex-wrap\" style=\"gap: 8px 16px;\"><li class=\"text-nowrap\">Santa Cruz, CA, USA</li><li>|</li><li>Job ID: 2847837</li></ul></span></div></div>"
+    },
+    {
+      "url": "https://amazon.jobs/en/jobs/2837385/jr-software-development-engineer-san-luis-obispo",
+      "job_title": "Jr. Software Development Engineer- San Luis Obispo",
+      "company": "Amazon",
+      "location": "San Luis Obispo, CA",
+      "raw_content": "<div class=\"info first col-12 col-md-8\"><h3 class=\"job-title\"><a class=\"job-link\" href=\"/en/jobs/2837385/jr-software-development-engineer-san-luis-obispo\">Jr. Software Development Engineer- San Luis Obispo</a></h3><div class=\"location-and-id d-inline-flex flex-row flex-wrap\" style=\"gap: 8px 16px;\"><span class=\"d-inline-flex flex-row flex-wrap mr-1\" style=\"gap: 8px 16px;\"><legend class=\"d-none\">Locations</legend><ul class=\"list-unstyled m-0 d-inline-flex flex-row flex-wrap\" style=\"gap: 8px 16px;\"><li class=\"text-nowrap\">San Luis Obispo, CA, USA</li><li>|</li><li>Job ID: 2837385</li></ul></span></div></div>"
+    }
+  ],
+  "scraped_at": "2025-09-20T16:32:15.041285",
+  "total_jobs": 3
+}

@@ -1,0 +1,43 @@
+amazon_check = [
+    {
+        "url": "https://amazon.jobs/en/jobs/3083424/jr-software-development-engineer-tempe-az-jr-developer-program",
+        "job_title": "Jr. Software Development Engineer - Tempe, AZ, Jr. Developer Program",
+        "company": "Amazon",
+        "location": "Tempe, AZ",
+        "raw_content": ""
+    },
+    {
+        "url": "https://amazon.jobs/en/jobs/2847837/jr-software-development-engineer-santa-cruz-ca-jr-developer-program",
+        "job_title": "Jr. Software Development Engineer - Santa Cruz, CA, Jr. Developer Program",
+        "company": "Amazon",
+        "location": "Santa Cruz, CA",
+        "raw_content": ""
+    },
+    {
+        "url": "https://amazon.jobs/en/jobs/2837385/jr-software-development-engineer-san-luis-obispo",
+        "job_title": "Jr. Software Development Engineer- San Luis Obispo",
+        "company": "Amazon",
+        "location": "San Luis Obispo, CA",
+        "raw_content": ""
+    }
+]
+
+blue_origin_check = [
+    {
+        "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Seattle-WA/Summer-2026-Fluid-Systems-Intern---Undergraduate_R54899",
+        "job_title": "Summer 2026 Fluid Systems & Propulsion Engineering Intern - Undergraduate",
+        "company": "Blue Origin",
+        "location": "5 Locations",
+        "raw_content": ""
+    }
+]
+
+epic_games_check = [
+    {
+        "url": "https://www.epicgames.com/site/en-US/careers/jobs/5639750004",
+        "job_title": "Concept Artist Intern",
+        "company": "Epic Games",
+        "location": "London, United Kingdom",
+        "raw_content": ""
+    }
+]

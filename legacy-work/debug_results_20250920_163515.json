@@ -1,0 +1,38 @@
+{
+  "timestamp": "20250920_163515",
+  "total_companies": 1,
+  "total_jobs": 1,
+  "results": [
+    {
+      "company": "Amazon",
+      "url": "https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&",
+      "strategy_used": "javascript",
+      "jobs_found": 1,
+      "jobs": [
+        {
+          "url": "https://www.amazon.jobs/applicant/check_application_status",
+          "title": "Review application status",
+          "company": "Amazon",
+          "location": "N/A",
+          "description": "",
+          "employment_type": "",
+          "date_posted": "",
+          "apply_url": "",
+          "raw_content": "<a class=\"check-status\" href=\"https://www.amazon.jobs/applicant/check_application_status\">Review application status</a>",
+          "source": "playwright"
+        }
+      ],
+      "processing_time": 8.298158884048462,
+      "errors": [],
+      "debug_info": {
+        "ats_api_jobs": 0,
+        "html_length": 34652,
+        "response_status": 200,
+        "jsonld_jobs": 0,
+        "inline_json_jobs": 0,
+        "static_html_jobs": 0,
+        "javascript_jobs": 1
+      }
+    }
+  ]
+}

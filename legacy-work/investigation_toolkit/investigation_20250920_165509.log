@@ -1,0 +1,95 @@
+2025-09-20 16:55:09,736 - INFO - ================================================================================
+2025-09-20 16:55:09,736 - INFO - STRATEGY 1: ATS API DETECTION
+2025-09-20 16:55:09,736 - INFO - ================================================================================
+2025-09-20 16:55:09,736 - INFO - Starting ATS API detection process...
+2025-09-20 16:55:09,736 - INFO - Target URL: https://jobs.stripe.com
+2025-09-20 16:55:09,736 - INFO - Step 1.1: Analyzing URL for known ATS vendor patterns
+2025-09-20 16:55:09,736 - INFO - Checking against 5 known ATS patterns:
+2025-09-20 16:55:09,737 - INFO - Checking LEVER pattern: lever\.co|api\.lever\.co
+2025-09-20 16:55:09,737 - INFO - No match for LEVER
+2025-09-20 16:55:09,737 - INFO - Checking GREENHOUSE pattern: greenhouse\.io|boards-api\.greenhouse\.io
+2025-09-20 16:55:09,737 - INFO - No match for GREENHOUSE
+2025-09-20 16:55:09,737 - INFO - Checking ASHBY pattern: ashbyhq\.com|jobs\.ashbyhq\.com
+2025-09-20 16:55:09,737 - INFO - No match for ASHBY
+2025-09-20 16:55:09,737 - INFO - Checking SMARTRECRUITERS pattern: smartrecruiters\.com
+2025-09-20 16:55:09,738 - INFO - No match for SMARTRECRUITERS
+2025-09-20 16:55:09,738 - INFO - Checking WORKDAY pattern: myworkdayjobs\.com
+2025-09-20 16:55:09,738 - INFO - No match for WORKDAY
+2025-09-20 16:55:09,738 - ERROR - No ATS vendor patterns matched in URL
+2025-09-20 16:55:09,738 - INFO - URL does not contain known ATS system indicators
+2025-09-20 16:55:09,738 - INFO - This means the site likely uses a custom job board or different ATS
+2025-09-20 16:55:09,739 - INFO - ================================================================================
+2025-09-20 16:55:09,739 - INFO - STRATEGY 1: ATS API DETECTION
+2025-09-20 16:55:09,739 - INFO - ================================================================================
+2025-09-20 16:55:09,739 - INFO - Starting ATS API detection process...
+2025-09-20 16:55:09,740 - INFO - Target URL: https://careers.google.com
+2025-09-20 16:55:09,740 - INFO - Step 1.1: Analyzing URL for known ATS vendor patterns
+2025-09-20 16:55:09,740 - INFO - Checking against 5 known ATS patterns:
+2025-09-20 16:55:09,740 - INFO - Checking LEVER pattern: lever\.co|api\.lever\.co
+2025-09-20 16:55:09,740 - INFO - No match for LEVER
+2025-09-20 16:55:09,740 - INFO - Checking GREENHOUSE pattern: greenhouse\.io|boards-api\.greenhouse\.io
+2025-09-20 16:55:09,740 - INFO - No match for GREENHOUSE
+2025-09-20 16:55:09,740 - INFO - Checking ASHBY pattern: ashbyhq\.com|jobs\.ashbyhq\.com
+2025-09-20 16:55:09,740 - INFO - No match for ASHBY
+2025-09-20 16:55:09,740 - INFO - Checking SMARTRECRUITERS pattern: smartrecruiters\.com
+2025-09-20 16:55:09,740 - INFO - No match for SMARTRECRUITERS
+2025-09-20 16:55:09,740 - INFO - Checking WORKDAY pattern: myworkdayjobs\.com
+2025-09-20 16:55:09,741 - INFO - No match for WORKDAY
+2025-09-20 16:55:09,741 - ERROR - No ATS vendor patterns matched in URL
+2025-09-20 16:55:09,741 - INFO - URL does not contain known ATS system indicators
+2025-09-20 16:55:09,741 - INFO - This means the site likely uses a custom job board or different ATS
+2025-09-20 16:55:09,741 - INFO - ================================================================================
+2025-09-20 16:55:09,741 - INFO - STRATEGY 2: JSON-LD JOBPOSTING SCHEMA DETECTION
+2025-09-20 16:55:09,741 - INFO - ================================================================================
+2025-09-20 16:55:09,742 - INFO - Starting JSON-LD structured data detection...
+2025-09-20 16:55:09,742 - INFO - Target URL: https://careers.google.com
+2025-09-20 16:55:09,742 - INFO - Looking for <script type='application/ld+json'> tags with JobPosting data
+2025-09-20 16:55:09,742 - INFO - Step 2.1: Fetching page HTML content
+2025-09-20 16:55:09,742 - INFO - Making GET request to: https://careers.google.com
+2025-09-20 16:55:09,742 - INFO - Timeout: 30 seconds
+2025-09-20 16:55:10,414 - INFO - Response received with status code: 200
+2025-09-20 16:55:10,414 - INFO - Response size: 817302 bytes
+2025-09-20 16:55:10,415 - INFO - Content-Type: text/html; charset=utf-8
+2025-09-20 16:55:10,415 - INFO - Step 2.2: Parsing HTML and searching for JSON-LD script tags
+2025-09-20 16:55:10,415 - INFO - Creating BeautifulSoup parser...
+2025-09-20 16:55:10,428 - INFO - HTML parsed successfully. Total elements: 787
+2025-09-20 16:55:10,429 - INFO - Searching for <script type='application/ld+json'> tags...
+2025-09-20 16:55:10,429 - INFO - Found 0 JSON-LD script tags
+2025-09-20 16:55:10,429 - ERROR - No JSON-LD script tags found in page
+2025-09-20 16:55:10,430 - INFO - This means the site does not use JSON-LD structured data
+2025-09-20 16:55:10,430 - INFO - JSON-LD is a standard way to mark up job postings with structured data
+2025-09-20 16:55:10,430 - INFO - ================================================================================
+2025-09-20 16:55:10,430 - INFO - STRATEGY 3: INLINE JSON BLOB DETECTION
+2025-09-20 16:55:10,430 - INFO - ================================================================================
+2025-09-20 16:55:10,430 - INFO - Starting inline JSON blob detection...
+2025-09-20 16:55:10,431 - INFO - Target URL: https://careers.google.com
+2025-09-20 16:55:10,431 - INFO - Looking for JavaScript variables containing job data
+2025-09-20 16:55:10,431 - INFO - Common patterns: __NEXT_DATA__, __INITIAL_STATE__, window.jobsData, etc.
+2025-09-20 16:55:10,431 - INFO - Step 3.1: Fetching page HTML content
+2025-09-20 16:55:10,431 - INFO - Making GET request to: https://careers.google.com
+2025-09-20 16:55:10,431 - INFO - Timeout: 30 seconds
+2025-09-20 16:55:10,646 - INFO - Response received with status code: 200
+2025-09-20 16:55:10,646 - INFO - Response size: 817302 bytes
+2025-09-20 16:55:10,646 - INFO - Content-Type: text/html; charset=utf-8
+2025-09-20 16:55:10,647 - INFO - Page HTML fetched successfully. Size: 817296 characters
+2025-09-20 16:55:10,647 - INFO - Step 3.2: Searching for known JSON blob patterns
+2025-09-20 16:55:10,647 - INFO - Testing 5 common JavaScript variable patterns:
+2025-09-20 16:55:10,647 - INFO - Pattern 1: Next.js __NEXT_DATA__
+2025-09-20 16:55:10,647 - INFO -   Regex: __NEXT_DATA__\s*=\s*({.+?});
+2025-09-20 16:55:10,648 - INFO -   No matches found for Next.js __NEXT_DATA__
+2025-09-20 16:55:10,648 - INFO - Pattern 2: React __INITIAL_STATE__
+2025-09-20 16:55:10,648 - INFO -   Regex: __INITIAL_STATE__\s*=\s*({.+?});
+2025-09-20 16:55:10,649 - INFO -   No matches found for React __INITIAL_STATE__
+2025-09-20 16:55:10,649 - INFO - Pattern 3: Generic jobs array
+2025-09-20 16:55:10,649 - INFO -   Regex: "jobs"\s*:\s*(\[.+?\])
+2025-09-20 16:55:10,649 - INFO -   No matches found for Generic jobs array
+2025-09-20 16:55:10,649 - INFO - Pattern 4: Custom __INITIAL_DATA__
+2025-09-20 16:55:10,650 - INFO -   Regex: window\.__INITIAL_DATA__\s*=\s*({.+?});
+2025-09-20 16:55:10,650 - INFO -   No matches found for Custom __INITIAL_DATA__
+2025-09-20 16:55:10,650 - INFO - Pattern 5: Custom jobsData variable
+2025-09-20 16:55:10,650 - INFO -   Regex: window\.jobsData\s*=\s*({.+?});
+2025-09-20 16:55:10,651 - INFO -   No matches found for Custom jobsData variable
+2025-09-20 16:55:10,651 - INFO - Pattern search complete. 0 patterns found matches
+2025-09-20 16:55:10,651 - ERROR - No inline JSON patterns found in page
+2025-09-20 16:55:10,651 - INFO - This means the site doesn't use common JavaScript data patterns
+2025-09-20 16:55:10,652 - INFO - The site might use different variable names or load data via AJAX

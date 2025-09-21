@@ -1,0 +1,10 @@
+{
+  "to_test_career_urls": [
+    "https://www.blueorigin.com/careers/search?employmentType=Intern",
+    "https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0",
+    "https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1",
+    "https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern",
+    "https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&"
+  ],
+  "scraped_career_post_urls": []
+}

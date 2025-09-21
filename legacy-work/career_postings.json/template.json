@@ -1,0 +1,9 @@
+all_career_postings = [
+    {
+        "url": "",
+        "job_title": "",
+        "company": "",
+        "location": "",
+        "raw_content": ""
+    }
+]

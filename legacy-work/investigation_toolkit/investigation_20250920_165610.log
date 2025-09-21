@@ -1,0 +1,60 @@
+2025-09-20 16:56:10,257 - INFO - ================================================================================
+2025-09-20 16:56:10,258 - INFO - STRATEGY 1: ATS API DETECTION
+2025-09-20 16:56:10,258 - INFO - ================================================================================
+2025-09-20 16:56:10,258 - INFO - Starting ATS API detection process...
+2025-09-20 16:56:10,258 - INFO - Target URL: https://boards.greenhouse.io/stripe
+2025-09-20 16:56:10,258 - INFO - Step 1.1: Analyzing URL for known ATS vendor patterns
+2025-09-20 16:56:10,258 - INFO - Checking against 5 known ATS patterns:
+2025-09-20 16:56:10,258 - INFO - Checking LEVER pattern: lever\.co|api\.lever\.co
+2025-09-20 16:56:10,281 - INFO - No match for LEVER
+2025-09-20 16:56:10,282 - INFO - Checking GREENHOUSE pattern: greenhouse\.io|boards-api\.greenhouse\.io
+2025-09-20 16:56:10,282 - SUCCESS - MATCH FOUND: GREENHOUSE vendor detected in URL
+2025-09-20 16:56:10,282 - INFO - Step 1.2: Extracting company identifier for GREENHOUSE
+2025-09-20 16:56:10,283 - INFO - Using extraction logic for greenhouse vendor
+2025-09-20 16:56:10,283 - SUCCESS - Company ID extracted: 'stripe'
+2025-09-20 16:56:10,283 - INFO - Extracted from URL using greenhouse pattern matching
+2025-09-20 16:56:10,283 - INFO - Step 1.3: Constructing ATS API endpoint URL
+2025-09-20 16:56:10,283 - INFO - Template: https://boards-api.greenhouse.io/v1/boards/{company}/jobs
+2025-09-20 16:56:10,283 - INFO - Constructed API URL: https://boards-api.greenhouse.io/v1/boards/stripe/jobs
+2025-09-20 16:56:10,283 - INFO - Step 1.4: Making API request to ATS endpoint
+2025-09-20 16:56:10,284 - INFO - Request URL: https://boards-api.greenhouse.io/v1/boards/stripe/jobs
+2025-09-20 16:56:10,284 - INFO - Request method: GET
+2025-09-20 16:56:10,284 - INFO - Timeout: 30 seconds
+2025-09-20 16:56:10,284 - INFO - User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb...
+2025-09-20 16:56:10,615 - INFO - Response received with status code: 200
+2025-09-20 16:56:10,616 - INFO - Response headers: {'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Date': 'Sat, 20 Sep 2025 23:56:12 GMT', 'X-Download-Options': 'noopen', 'Content-Encoding': 'gzip', 'Vary': 'Accept-Encoding, Origin', 'X-Farm-Id': 'us', 'ETag': 'W/"a1ac4b1555c1d16e0ca096010a04d1fc"', 'Cache-Control': 'max-age=0, private, must-revalidate', 'X-Request-Id': 'b3347b1850fc91362831726bdc21e407', 'X-Runtime': '0.014027', 'Strict-Transport-Security': 'max-age=31536000; includeSubDomains', 'X-XSS-Protection': '1; mode=block', 'X-Cache': 'Miss from cloudfront', 'Via': '1.1 56ae3d1e6ac6bd80745400fd9e0e0bbe.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'SFO53-P3', 'X-Amz-Cf-Id': 'CH4u40LZ7J8Y-2kwTrR39CKj5jToFmWsT8F_AV7Q4J0rxLojCsE7-w=='}
+2025-09-20 16:56:10,616 - INFO - Response size: 240951 bytes
+2025-09-20 16:56:10,616 - INFO - Response encoding: utf-8
+2025-09-20 16:56:10,616 - INFO - Step 1.5: Parsing JSON response from ATS API
+2025-09-20 16:56:10,616 - INFO - Attempting to decode JSON data...
+2025-09-20 16:56:10,622 - SUCCESS - JSON parsing successful
+2025-09-20 16:56:10,623 - INFO - JSON data type: <class 'dict'>
+2025-09-20 16:56:10,623 - INFO - JSON contains 2 top-level keys: ['jobs', 'meta']
+2025-09-20 16:56:10,624 - INFO - Full response size: 255662 characters
+2025-09-20 16:56:10,624 - INFO - Step 1.6: Parsing job data using GREENHOUSE format
+2025-09-20 16:56:10,625 - INFO - Calling _parse_ats_response() with vendor='greenhouse'
+2025-09-20 16:56:10,625 - SUCCESS - SUCCESS: Extracted 439 jobs from GREENHOUSE API
+2025-09-20 16:56:10,625 - INFO - Job extraction breakdown:
+2025-09-20 16:56:10,625 - INFO -   Job 1: Account Content Strategist, Executive Marketing - London
+2025-09-20 16:56:10,626 - INFO -     URL: https://stripe.com/jobs/search?gh_jid=7089230
+2025-09-20 16:56:10,626 - INFO -     Company: 
+2025-09-20 16:56:10,626 - INFO -     Employment Type: 
+2025-09-20 16:56:10,626 - INFO -   Job 2: Account Executive, BaaS Product Sales (German Speaking) - DE-Berlin, London, Dublin
+2025-09-20 16:56:10,626 - INFO -     URL: https://stripe.com/jobs/search?gh_jid=6931807
+2025-09-20 16:56:10,626 - INFO -     Company: 
+2025-09-20 16:56:10,626 - INFO -     Employment Type: 
+2025-09-20 16:56:10,627 - INFO -   Job 3: Account Executive, Billing  - Remote
+2025-09-20 16:56:10,627 - INFO -     URL: https://stripe.com/jobs/search?gh_jid=7141701
+2025-09-20 16:56:10,627 - INFO -     Company: 
+2025-09-20 16:56:10,627 - INFO -     Employment Type: 
+2025-09-20 16:56:10,627 - INFO -   Job 4: Account Executive, Enterprise  - Toronto 
+2025-09-20 16:56:10,627 - INFO -     URL: https://stripe.com/jobs/search?gh_jid=7099651
+2025-09-20 16:56:10,627 - INFO -     Company: 
+2025-09-20 16:56:10,628 - INFO -     Employment Type: 
+2025-09-20 16:56:10,628 - INFO -   Job 5: Account Executive, Enterprise (CEE) - LOCATION
+2025-09-20 16:56:10,628 - INFO -     URL: https://stripe.com/jobs/search?gh_jid=7190007
+2025-09-20 16:56:10,628 - INFO -     Company: 
+2025-09-20 16:56:10,628 - INFO -     Employment Type: 
+2025-09-20 16:56:10,628 - INFO -   ... and 434 more jobs
+2025-09-20 16:56:10,628 - INFO - All jobs extracted using method: ats_api_greenhouse
+2025-09-20 16:56:10,628 - INFO - ATS API detection completed. Jobs found: 439

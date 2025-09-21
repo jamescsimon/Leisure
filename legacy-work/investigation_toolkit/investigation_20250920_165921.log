@@ -1,0 +1,339 @@
+2025-09-20 16:59:21,965 - INFO - ================================================================================
+2025-09-20 16:59:21,966 - INFO - STRATEGY 1: ATS API DETECTION
+2025-09-20 16:59:21,966 - INFO - ================================================================================
+2025-09-20 16:59:21,966 - INFO - Starting ATS API detection process...
+2025-09-20 16:59:21,966 - INFO - Target URL: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:59:21,966 - INFO - Step 1.1: Analyzing URL for known ATS vendor patterns
+2025-09-20 16:59:21,966 - INFO - Checking against 5 known ATS patterns:
+2025-09-20 16:59:21,966 - INFO - Checking LEVER pattern: lever\.co|api\.lever\.co
+2025-09-20 16:59:21,976 - INFO - No match for LEVER
+2025-09-20 16:59:21,977 - INFO - Checking GREENHOUSE pattern: greenhouse\.io|boards-api\.greenhouse\.io
+2025-09-20 16:59:21,977 - INFO - No match for GREENHOUSE
+2025-09-20 16:59:21,977 - INFO - Checking ASHBY pattern: ashbyhq\.com|jobs\.ashbyhq\.com
+2025-09-20 16:59:21,978 - INFO - No match for ASHBY
+2025-09-20 16:59:21,978 - INFO - Checking SMARTRECRUITERS pattern: smartrecruiters\.com
+2025-09-20 16:59:21,978 - INFO - No match for SMARTRECRUITERS
+2025-09-20 16:59:21,978 - INFO - Checking WORKDAY pattern: myworkdayjobs\.com
+2025-09-20 16:59:21,978 - INFO - No match for WORKDAY
+2025-09-20 16:59:21,978 - ERROR - No ATS vendor patterns matched in URL
+2025-09-20 16:59:21,979 - INFO - URL does not contain known ATS system indicators
+2025-09-20 16:59:21,979 - INFO - This means the site likely uses a custom job board or different ATS
+2025-09-20 16:59:21,979 - INFO - ================================================================================
+2025-09-20 16:59:21,979 - INFO - STRATEGY 2: JSON-LD JOBPOSTING SCHEMA DETECTION
+2025-09-20 16:59:21,979 - INFO - ================================================================================
+2025-09-20 16:59:21,979 - INFO - Starting JSON-LD structured data detection...
+2025-09-20 16:59:21,979 - INFO - Target URL: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:59:21,979 - INFO - Looking for <script type='application/ld+json'> tags with JobPosting data
+2025-09-20 16:59:21,979 - INFO - Step 2.1: Fetching page HTML content
+2025-09-20 16:59:21,979 - INFO - Making GET request to: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:59:21,980 - INFO - Timeout: 30 seconds
+2025-09-20 16:59:22,470 - INFO - Response received with status code: 200
+2025-09-20 16:59:22,471 - INFO - Response size: 631698 bytes
+2025-09-20 16:59:22,471 - INFO - Content-Type: text/html; charset=utf-8
+2025-09-20 16:59:22,471 - INFO - Step 2.2: Parsing HTML and searching for JSON-LD script tags
+2025-09-20 16:59:22,471 - INFO - Creating BeautifulSoup parser...
+2025-09-20 16:59:22,499 - INFO - HTML parsed successfully. Total elements: 1480
+2025-09-20 16:59:22,500 - INFO - Searching for <script type='application/ld+json'> tags...
+2025-09-20 16:59:22,502 - INFO - Found 1 JSON-LD script tags
+2025-09-20 16:59:22,503 - INFO - JSON-LD script tags found! Analyzing content...
+2025-09-20 16:59:22,504 - INFO - Step 2.3.1: Analyzing JSON-LD script tag 1/1
+2025-09-20 16:59:22,504 - INFO - Script content length: 884 characters
+2025-09-20 16:59:22,504 - INFO - Attempting to parse JSON content...
+2025-09-20 16:59:22,504 - SUCCESS - JSON parsing successful
+2025-09-20 16:59:22,504 - INFO - Script contains single JSON object with keys: ['@context', '@graph']
+2025-09-20 16:59:22,504 - INFO - Searching for JobPosting objects in 1 items...
+2025-09-20 16:59:22,504 - INFO -   Item 1: @type = 'Unknown'
+2025-09-20 16:59:22,505 - INFO - Step 2.4: JSON-LD analysis complete
+2025-09-20 16:59:22,505 - INFO - Total JobPosting objects found: 0
+2025-09-20 16:59:22,505 - INFO - Valid jobs extracted: 0
+2025-09-20 16:59:22,505 - ERROR - No JobPosting objects found in JSON-LD scripts
+2025-09-20 16:59:22,505 - INFO - This means the site uses JSON-LD but not for job postings
+2025-09-20 16:59:22,505 - INFO - JSON-LD might be used for other structured data (Organization, etc.)
+2025-09-20 16:59:22,505 - INFO - JSON-LD detection completed. Jobs found: 0
+2025-09-20 16:59:22,506 - INFO - ================================================================================
+2025-09-20 16:59:22,506 - INFO - STRATEGY 3: INLINE JSON BLOB DETECTION
+2025-09-20 16:59:22,506 - INFO - ================================================================================
+2025-09-20 16:59:22,506 - INFO - Starting inline JSON blob detection...
+2025-09-20 16:59:22,506 - INFO - Target URL: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:59:22,507 - INFO - Looking for JavaScript variables containing job data
+2025-09-20 16:59:22,507 - INFO - Common patterns: __NEXT_DATA__, __INITIAL_STATE__, window.jobsData, etc.
+2025-09-20 16:59:22,507 - INFO - Step 3.1: Fetching page HTML content
+2025-09-20 16:59:22,507 - INFO - Making GET request to: https://www.blueorigin.com/careers/search?employmentType=Intern
+2025-09-20 16:59:22,507 - INFO - Timeout: 30 seconds
+2025-09-20 16:59:22,761 - INFO - Response received with status code: 200
+2025-09-20 16:59:22,762 - INFO - Response size: 631655 bytes
+2025-09-20 16:59:22,762 - INFO - Content-Type: text/html; charset=utf-8
+2025-09-20 16:59:22,762 - INFO - Page HTML fetched successfully. Size: 630996 characters
+2025-09-20 16:59:22,763 - INFO - Step 3.2: Searching for known JSON blob patterns
+2025-09-20 16:59:22,763 - INFO - Testing 5 common JavaScript variable patterns:
+2025-09-20 16:59:22,763 - INFO - Pattern 1: Next.js __NEXT_DATA__
+2025-09-20 16:59:22,763 - INFO -   Regex: __NEXT_DATA__\s*=\s*({.+?});
+2025-09-20 16:59:22,763 - INFO -   No matches found for Next.js __NEXT_DATA__
+2025-09-20 16:59:22,764 - INFO - Pattern 2: React __INITIAL_STATE__
+2025-09-20 16:59:22,764 - INFO -   Regex: __INITIAL_STATE__\s*=\s*({.+?});
+2025-09-20 16:59:22,764 - INFO -   No matches found for React __INITIAL_STATE__
+2025-09-20 16:59:22,765 - INFO - Pattern 3: Generic jobs array
+2025-09-20 16:59:22,765 - INFO -   Regex: "jobs"\s*:\s*(\[.+?\])
+2025-09-20 16:59:22,765 - INFO -   No matches found for Generic jobs array
+2025-09-20 16:59:22,766 - INFO - Pattern 4: Custom __INITIAL_DATA__
+2025-09-20 16:59:22,766 - INFO -   Regex: window\.__INITIAL_DATA__\s*=\s*({.+?});
+2025-09-20 16:59:22,766 - INFO -   No matches found for Custom __INITIAL_DATA__
+2025-09-20 16:59:22,766 - INFO - Pattern 5: Custom jobsData variable
+2025-09-20 16:59:22,767 - INFO -   Regex: window\.jobsData\s*=\s*({.+?});
+2025-09-20 16:59:22,767 - INFO -   No matches found for Custom jobsData variable
+2025-09-20 16:59:22,767 - INFO - Pattern search complete. 0 patterns found matches
+2025-09-20 16:59:22,767 - ERROR - No inline JSON patterns found in page
+2025-09-20 16:59:22,768 - INFO - This means the site doesn't use common JavaScript data patterns
+2025-09-20 16:59:22,768 - INFO - The site might use different variable names or load data via AJAX
+2025-09-20 16:59:24,093 - INFO - ================================================================================
+2025-09-20 16:59:24,094 - INFO - STRATEGY 1: ATS API DETECTION
+2025-09-20 16:59:24,094 - INFO - ================================================================================
+2025-09-20 16:59:24,094 - INFO - Starting ATS API detection process...
+2025-09-20 16:59:24,094 - INFO - Target URL: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:59:24,094 - INFO - Step 1.1: Analyzing URL for known ATS vendor patterns
+2025-09-20 16:59:24,095 - INFO - Checking against 5 known ATS patterns:
+2025-09-20 16:59:24,095 - INFO - Checking LEVER pattern: lever\.co|api\.lever\.co
+2025-09-20 16:59:24,095 - INFO - No match for LEVER
+2025-09-20 16:59:24,095 - INFO - Checking GREENHOUSE pattern: greenhouse\.io|boards-api\.greenhouse\.io
+2025-09-20 16:59:24,095 - INFO - No match for GREENHOUSE
+2025-09-20 16:59:24,095 - INFO - Checking ASHBY pattern: ashbyhq\.com|jobs\.ashbyhq\.com
+2025-09-20 16:59:24,095 - INFO - No match for ASHBY
+2025-09-20 16:59:24,096 - INFO - Checking SMARTRECRUITERS pattern: smartrecruiters\.com
+2025-09-20 16:59:24,096 - INFO - No match for SMARTRECRUITERS
+2025-09-20 16:59:24,096 - INFO - Checking WORKDAY pattern: myworkdayjobs\.com
+2025-09-20 16:59:24,096 - INFO - No match for WORKDAY
+2025-09-20 16:59:24,096 - ERROR - No ATS vendor patterns matched in URL
+2025-09-20 16:59:24,096 - INFO - URL does not contain known ATS system indicators
+2025-09-20 16:59:24,096 - INFO - This means the site likely uses a custom job board or different ATS
+2025-09-20 16:59:24,097 - INFO - ================================================================================
+2025-09-20 16:59:24,097 - INFO - STRATEGY 2: JSON-LD JOBPOSTING SCHEMA DETECTION
+2025-09-20 16:59:24,097 - INFO - ================================================================================
+2025-09-20 16:59:24,097 - INFO - Starting JSON-LD structured data detection...
+2025-09-20 16:59:24,097 - INFO - Target URL: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:59:24,098 - INFO - Looking for <script type='application/ld+json'> tags with JobPosting data
+2025-09-20 16:59:24,098 - INFO - Step 2.1: Fetching page HTML content
+2025-09-20 16:59:24,098 - INFO - Making GET request to: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:59:24,098 - INFO - Timeout: 30 seconds
+2025-09-20 16:59:25,178 - INFO - Response received with status code: 200
+2025-09-20 16:59:25,179 - INFO - Response size: 104314 bytes
+2025-09-20 16:59:25,179 - INFO - Content-Type: text/html; charset=utf-8
+2025-09-20 16:59:25,179 - INFO - Step 2.2: Parsing HTML and searching for JSON-LD script tags
+2025-09-20 16:59:25,179 - INFO - Creating BeautifulSoup parser...
+2025-09-20 16:59:25,185 - INFO - HTML parsed successfully. Total elements: 303
+2025-09-20 16:59:25,185 - INFO - Searching for <script type='application/ld+json'> tags...
+2025-09-20 16:59:25,185 - INFO - Found 0 JSON-LD script tags
+2025-09-20 16:59:25,186 - ERROR - No JSON-LD script tags found in page
+2025-09-20 16:59:25,186 - INFO - This means the site does not use JSON-LD structured data
+2025-09-20 16:59:25,186 - INFO - JSON-LD is a standard way to mark up job postings with structured data
+2025-09-20 16:59:25,186 - INFO - ================================================================================
+2025-09-20 16:59:25,186 - INFO - STRATEGY 3: INLINE JSON BLOB DETECTION
+2025-09-20 16:59:25,186 - INFO - ================================================================================
+2025-09-20 16:59:25,186 - INFO - Starting inline JSON blob detection...
+2025-09-20 16:59:25,186 - INFO - Target URL: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:59:25,186 - INFO - Looking for JavaScript variables containing job data
+2025-09-20 16:59:25,186 - INFO - Common patterns: __NEXT_DATA__, __INITIAL_STATE__, window.jobsData, etc.
+2025-09-20 16:59:25,187 - INFO - Step 3.1: Fetching page HTML content
+2025-09-20 16:59:25,187 - INFO - Making GET request to: https://lifeattiktok.com/search?recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7391494724038953254&location_code_list=CT_247%2CCT_221%2CCT_94%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_130%2CCT_157%2CCT_233&keyword=&limit=12&offset=0
+2025-09-20 16:59:25,187 - INFO - Timeout: 30 seconds
+2025-09-20 16:59:26,510 - INFO - Response received with status code: 200
+2025-09-20 16:59:26,510 - INFO - Response size: 104314 bytes
+2025-09-20 16:59:26,511 - INFO - Content-Type: text/html; charset=utf-8
+2025-09-20 16:59:26,511 - INFO - Page HTML fetched successfully. Size: 104261 characters
+2025-09-20 16:59:26,511 - INFO - Step 3.2: Searching for known JSON blob patterns
+2025-09-20 16:59:26,511 - INFO - Testing 5 common JavaScript variable patterns:
+2025-09-20 16:59:26,511 - INFO - Pattern 1: Next.js __NEXT_DATA__
+2025-09-20 16:59:26,512 - INFO -   Regex: __NEXT_DATA__\s*=\s*({.+?});
+2025-09-20 16:59:26,512 - INFO -   No matches found for Next.js __NEXT_DATA__
+2025-09-20 16:59:26,512 - INFO - Pattern 2: React __INITIAL_STATE__
+2025-09-20 16:59:26,512 - INFO -   Regex: __INITIAL_STATE__\s*=\s*({.+?});
+2025-09-20 16:59:26,512 - INFO -   No matches found for React __INITIAL_STATE__
+2025-09-20 16:59:26,512 - INFO - Pattern 3: Generic jobs array
+2025-09-20 16:59:26,512 - INFO -   Regex: "jobs"\s*:\s*(\[.+?\])
+2025-09-20 16:59:26,513 - INFO -   No matches found for Generic jobs array
+2025-09-20 16:59:26,513 - INFO - Pattern 4: Custom __INITIAL_DATA__
+2025-09-20 16:59:26,513 - INFO -   Regex: window\.__INITIAL_DATA__\s*=\s*({.+?});
+2025-09-20 16:59:26,513 - INFO -   No matches found for Custom __INITIAL_DATA__
+2025-09-20 16:59:26,513 - INFO - Pattern 5: Custom jobsData variable
+2025-09-20 16:59:26,513 - INFO -   Regex: window\.jobsData\s*=\s*({.+?});
+2025-09-20 16:59:26,513 - INFO -   No matches found for Custom jobsData variable
+2025-09-20 16:59:26,513 - INFO - Pattern search complete. 0 patterns found matches
+2025-09-20 16:59:26,513 - ERROR - No inline JSON patterns found in page
+2025-09-20 16:59:26,514 - INFO - This means the site doesn't use common JavaScript data patterns
+2025-09-20 16:59:26,514 - INFO - The site might use different variable names or load data via AJAX
+2025-09-20 16:59:27,435 - INFO - ================================================================================
+2025-09-20 16:59:27,436 - INFO - STRATEGY 1: ATS API DETECTION
+2025-09-20 16:59:27,436 - INFO - ================================================================================
+2025-09-20 16:59:27,436 - INFO - Starting ATS API detection process...
+2025-09-20 16:59:27,436 - INFO - Target URL: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:59:27,436 - INFO - Step 1.1: Analyzing URL for known ATS vendor patterns
+2025-09-20 16:59:27,436 - INFO - Checking against 5 known ATS patterns:
+2025-09-20 16:59:27,436 - INFO - Checking LEVER pattern: lever\.co|api\.lever\.co
+2025-09-20 16:59:27,437 - INFO - No match for LEVER
+2025-09-20 16:59:27,437 - INFO - Checking GREENHOUSE pattern: greenhouse\.io|boards-api\.greenhouse\.io
+2025-09-20 16:59:27,437 - INFO - No match for GREENHOUSE
+2025-09-20 16:59:27,437 - INFO - Checking ASHBY pattern: ashbyhq\.com|jobs\.ashbyhq\.com
+2025-09-20 16:59:27,437 - INFO - No match for ASHBY
+2025-09-20 16:59:27,437 - INFO - Checking SMARTRECRUITERS pattern: smartrecruiters\.com
+2025-09-20 16:59:27,437 - INFO - No match for SMARTRECRUITERS
+2025-09-20 16:59:27,437 - INFO - Checking WORKDAY pattern: myworkdayjobs\.com
+2025-09-20 16:59:27,437 - INFO - No match for WORKDAY
+2025-09-20 16:59:27,438 - ERROR - No ATS vendor patterns matched in URL
+2025-09-20 16:59:27,438 - INFO - URL does not contain known ATS system indicators
+2025-09-20 16:59:27,438 - INFO - This means the site likely uses a custom job board or different ATS
+2025-09-20 16:59:27,438 - INFO - ================================================================================
+2025-09-20 16:59:27,438 - INFO - STRATEGY 2: JSON-LD JOBPOSTING SCHEMA DETECTION
+2025-09-20 16:59:27,438 - INFO - ================================================================================
+2025-09-20 16:59:27,438 - INFO - Starting JSON-LD structured data detection...
+2025-09-20 16:59:27,439 - INFO - Target URL: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:59:27,439 - INFO - Looking for <script type='application/ld+json'> tags with JobPosting data
+2025-09-20 16:59:27,439 - INFO - Step 2.1: Fetching page HTML content
+2025-09-20 16:59:27,439 - INFO - Making GET request to: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:59:27,440 - INFO - Timeout: 30 seconds
+2025-09-20 16:59:27,697 - INFO - Response received with status code: 403
+2025-09-20 16:59:27,697 - INFO - Response size: 28396 bytes
+2025-09-20 16:59:27,697 - INFO - Content-Type: text/html; charset=UTF-8
+2025-09-20 16:59:27,698 - ERROR - Failed to fetch page: 403 Client Error: Forbidden for url: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:59:27,698 - INFO - This could mean the URL is unreachable or the site is down
+2025-09-20 16:59:27,698 - INFO - JSON-LD detection completed. Jobs found: 0
+2025-09-20 16:59:27,699 - INFO - ================================================================================
+2025-09-20 16:59:27,699 - INFO - STRATEGY 3: INLINE JSON BLOB DETECTION
+2025-09-20 16:59:27,699 - INFO - ================================================================================
+2025-09-20 16:59:27,700 - INFO - Starting inline JSON blob detection...
+2025-09-20 16:59:27,700 - INFO - Target URL: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:59:27,700 - INFO - Looking for JavaScript variables containing job data
+2025-09-20 16:59:27,700 - INFO - Common patterns: __NEXT_DATA__, __INITIAL_STATE__, window.jobsData, etc.
+2025-09-20 16:59:27,700 - INFO - Step 3.1: Fetching page HTML content
+2025-09-20 16:59:27,700 - INFO - Making GET request to: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:59:27,700 - INFO - Timeout: 30 seconds
+2025-09-20 16:59:27,979 - INFO - Response received with status code: 403
+2025-09-20 16:59:27,979 - INFO - Response size: 28609 bytes
+2025-09-20 16:59:27,979 - INFO - Content-Type: text/html; charset=UTF-8
+2025-09-20 16:59:27,979 - ERROR - Failed to fetch page: 403 Client Error: Forbidden for url: https://www.epicgames.com/site/en-US/careers/jobs?type=Intern&page=1
+2025-09-20 16:59:27,979 - INFO - This could mean the URL is unreachable or the site is down
+2025-09-20 16:59:27,979 - INFO - Inline JSON detection completed. Jobs found: 0
+2025-09-20 16:59:35,265 - INFO - ================================================================================
+2025-09-20 16:59:35,265 - INFO - STRATEGY 1: ATS API DETECTION
+2025-09-20 16:59:35,266 - INFO - ================================================================================
+2025-09-20 16:59:35,266 - INFO - Starting ATS API detection process...
+2025-09-20 16:59:35,266 - INFO - Target URL: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:59:35,266 - INFO - Step 1.1: Analyzing URL for known ATS vendor patterns
+2025-09-20 16:59:35,266 - INFO - Checking against 5 known ATS patterns:
+2025-09-20 16:59:35,266 - INFO - Checking LEVER pattern: lever\.co|api\.lever\.co
+2025-09-20 16:59:35,266 - INFO - No match for LEVER
+2025-09-20 16:59:35,267 - INFO - Checking GREENHOUSE pattern: greenhouse\.io|boards-api\.greenhouse\.io
+2025-09-20 16:59:35,267 - INFO - No match for GREENHOUSE
+2025-09-20 16:59:35,267 - INFO - Checking ASHBY pattern: ashbyhq\.com|jobs\.ashbyhq\.com
+2025-09-20 16:59:35,267 - INFO - No match for ASHBY
+2025-09-20 16:59:35,267 - INFO - Checking SMARTRECRUITERS pattern: smartrecruiters\.com
+2025-09-20 16:59:35,267 - INFO - No match for SMARTRECRUITERS
+2025-09-20 16:59:35,267 - INFO - Checking WORKDAY pattern: myworkdayjobs\.com
+2025-09-20 16:59:35,268 - INFO - No match for WORKDAY
+2025-09-20 16:59:35,268 - ERROR - No ATS vendor patterns matched in URL
+2025-09-20 16:59:35,268 - INFO - URL does not contain known ATS system indicators
+2025-09-20 16:59:35,268 - INFO - This means the site likely uses a custom job board or different ATS
+2025-09-20 16:59:35,268 - INFO - ================================================================================
+2025-09-20 16:59:35,268 - INFO - STRATEGY 2: JSON-LD JOBPOSTING SCHEMA DETECTION
+2025-09-20 16:59:35,268 - INFO - ================================================================================
+2025-09-20 16:59:35,269 - INFO - Starting JSON-LD structured data detection...
+2025-09-20 16:59:35,269 - INFO - Target URL: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:59:35,269 - INFO - Looking for <script type='application/ld+json'> tags with JobPosting data
+2025-09-20 16:59:35,269 - INFO - Step 2.1: Fetching page HTML content
+2025-09-20 16:59:35,269 - INFO - Making GET request to: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:59:35,269 - INFO - Timeout: 30 seconds
+2025-09-20 16:59:35,545 - INFO - Response received with status code: 403
+2025-09-20 16:59:35,545 - INFO - Response size: 395 bytes
+2025-09-20 16:59:35,545 - INFO - Content-Type: text/html
+2025-09-20 16:59:35,546 - ERROR - Failed to fetch page: 403 Client Error: Forbidden for url: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:59:35,546 - INFO - This could mean the URL is unreachable or the site is down
+2025-09-20 16:59:35,546 - INFO - JSON-LD detection completed. Jobs found: 0
+2025-09-20 16:59:35,547 - INFO - ================================================================================
+2025-09-20 16:59:35,547 - INFO - STRATEGY 3: INLINE JSON BLOB DETECTION
+2025-09-20 16:59:35,547 - INFO - ================================================================================
+2025-09-20 16:59:35,547 - INFO - Starting inline JSON blob detection...
+2025-09-20 16:59:35,547 - INFO - Target URL: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:59:35,547 - INFO - Looking for JavaScript variables containing job data
+2025-09-20 16:59:35,547 - INFO - Common patterns: __NEXT_DATA__, __INITIAL_STATE__, window.jobsData, etc.
+2025-09-20 16:59:35,547 - INFO - Step 3.1: Fetching page HTML content
+2025-09-20 16:59:35,548 - INFO - Making GET request to: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:59:35,548 - INFO - Timeout: 30 seconds
+2025-09-20 16:59:35,826 - INFO - Response received with status code: 403
+2025-09-20 16:59:35,826 - INFO - Response size: 395 bytes
+2025-09-20 16:59:35,826 - INFO - Content-Type: text/html
+2025-09-20 16:59:35,826 - ERROR - Failed to fetch page: 403 Client Error: Forbidden for url: https://www.tesla.com/careers/search/?site=US&department=ai-robotics&type=intern
+2025-09-20 16:59:35,827 - INFO - This could mean the URL is unreachable or the site is down
+2025-09-20 16:59:35,827 - INFO - Inline JSON detection completed. Jobs found: 0
+2025-09-20 16:59:40,908 - INFO - ================================================================================
+2025-09-20 16:59:40,908 - INFO - STRATEGY 1: ATS API DETECTION
+2025-09-20 16:59:40,908 - INFO - ================================================================================
+2025-09-20 16:59:40,908 - INFO - Starting ATS API detection process...
+2025-09-20 16:59:40,908 - INFO - Target URL: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:59:40,908 - INFO - Step 1.1: Analyzing URL for known ATS vendor patterns
+2025-09-20 16:59:40,908 - INFO - Checking against 5 known ATS patterns:
+2025-09-20 16:59:40,908 - INFO - Checking LEVER pattern: lever\.co|api\.lever\.co
+2025-09-20 16:59:40,908 - INFO - No match for LEVER
+2025-09-20 16:59:40,909 - INFO - Checking GREENHOUSE pattern: greenhouse\.io|boards-api\.greenhouse\.io
+2025-09-20 16:59:40,909 - INFO - No match for GREENHOUSE
+2025-09-20 16:59:40,909 - INFO - Checking ASHBY pattern: ashbyhq\.com|jobs\.ashbyhq\.com
+2025-09-20 16:59:40,910 - INFO - No match for ASHBY
+2025-09-20 16:59:40,910 - INFO - Checking SMARTRECRUITERS pattern: smartrecruiters\.com
+2025-09-20 16:59:40,910 - INFO - No match for SMARTRECRUITERS
+2025-09-20 16:59:40,910 - INFO - Checking WORKDAY pattern: myworkdayjobs\.com
+2025-09-20 16:59:40,910 - INFO - No match for WORKDAY
+2025-09-20 16:59:40,910 - ERROR - No ATS vendor patterns matched in URL
+2025-09-20 16:59:40,910 - INFO - URL does not contain known ATS system indicators
+2025-09-20 16:59:40,910 - INFO - This means the site likely uses a custom job board or different ATS
+2025-09-20 16:59:40,910 - INFO - ================================================================================
+2025-09-20 16:59:40,911 - INFO - STRATEGY 2: JSON-LD JOBPOSTING SCHEMA DETECTION
+2025-09-20 16:59:40,911 - INFO - ================================================================================
+2025-09-20 16:59:40,911 - INFO - Starting JSON-LD structured data detection...
+2025-09-20 16:59:40,911 - INFO - Target URL: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:59:40,911 - INFO - Looking for <script type='application/ld+json'> tags with JobPosting data
+2025-09-20 16:59:40,911 - INFO - Step 2.1: Fetching page HTML content
+2025-09-20 16:59:40,911 - INFO - Making GET request to: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:59:40,912 - INFO - Timeout: 30 seconds
+2025-09-20 16:59:41,640 - INFO - Response received with status code: 200
+2025-09-20 16:59:41,640 - INFO - Response size: 34665 bytes
+2025-09-20 16:59:41,640 - INFO - Content-Type: text/html; charset=utf-8
+2025-09-20 16:59:41,641 - INFO - Step 2.2: Parsing HTML and searching for JSON-LD script tags
+2025-09-20 16:59:41,641 - INFO - Creating BeautifulSoup parser...
+2025-09-20 16:59:41,645 - INFO - HTML parsed successfully. Total elements: 177
+2025-09-20 16:59:41,645 - INFO - Searching for <script type='application/ld+json'> tags...
+2025-09-20 16:59:41,646 - INFO - Found 0 JSON-LD script tags
+2025-09-20 16:59:41,646 - ERROR - No JSON-LD script tags found in page
+2025-09-20 16:59:41,646 - INFO - This means the site does not use JSON-LD structured data
+2025-09-20 16:59:41,646 - INFO - JSON-LD is a standard way to mark up job postings with structured data
+2025-09-20 16:59:41,646 - INFO - ================================================================================
+2025-09-20 16:59:41,647 - INFO - STRATEGY 3: INLINE JSON BLOB DETECTION
+2025-09-20 16:59:41,647 - INFO - ================================================================================
+2025-09-20 16:59:41,647 - INFO - Starting inline JSON blob detection...
+2025-09-20 16:59:41,647 - INFO - Target URL: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:59:41,647 - INFO - Looking for JavaScript variables containing job data
+2025-09-20 16:59:41,647 - INFO - Common patterns: __NEXT_DATA__, __INITIAL_STATE__, window.jobsData, etc.
+2025-09-20 16:59:41,647 - INFO - Step 3.1: Fetching page HTML content
+2025-09-20 16:59:41,647 - INFO - Making GET request to: https://amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&category%5B%5D=software-development&job_type%5B%5D=Part-Time&country%5B%5D=USA&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&
+2025-09-20 16:59:41,648 - INFO - Timeout: 30 seconds
+2025-09-20 16:59:42,075 - INFO - Response received with status code: 200
+2025-09-20 16:59:42,075 - INFO - Response size: 34665 bytes
+2025-09-20 16:59:42,075 - INFO - Content-Type: text/html; charset=utf-8
+2025-09-20 16:59:42,075 - INFO - Page HTML fetched successfully. Size: 34652 characters
+2025-09-20 16:59:42,076 - INFO - Step 3.2: Searching for known JSON blob patterns
+2025-09-20 16:59:42,076 - INFO - Testing 5 common JavaScript variable patterns:
+2025-09-20 16:59:42,076 - INFO - Pattern 1: Next.js __NEXT_DATA__
+2025-09-20 16:59:42,076 - INFO -   Regex: __NEXT_DATA__\s*=\s*({.+?});
+2025-09-20 16:59:42,076 - INFO -   No matches found for Next.js __NEXT_DATA__
+2025-09-20 16:59:42,077 - INFO - Pattern 2: React __INITIAL_STATE__
+2025-09-20 16:59:42,077 - INFO -   Regex: __INITIAL_STATE__\s*=\s*({.+?});
+2025-09-20 16:59:42,077 - INFO -   No matches found for React __INITIAL_STATE__
+2025-09-20 16:59:42,077 - INFO - Pattern 3: Generic jobs array
+2025-09-20 16:59:42,077 - INFO -   Regex: "jobs"\s*:\s*(\[.+?\])
+2025-09-20 16:59:42,077 - INFO -   No matches found for Generic jobs array
+2025-09-20 16:59:42,077 - INFO - Pattern 4: Custom __INITIAL_DATA__
+2025-09-20 16:59:42,078 - INFO -   Regex: window\.__INITIAL_DATA__\s*=\s*({.+?});
+2025-09-20 16:59:42,078 - INFO -   No matches found for Custom __INITIAL_DATA__
+2025-09-20 16:59:42,078 - INFO - Pattern 5: Custom jobsData variable
+2025-09-20 16:59:42,078 - INFO -   Regex: window\.jobsData\s*=\s*({.+?});
+2025-09-20 16:59:42,078 - INFO -   No matches found for Custom jobsData variable
+2025-09-20 16:59:42,078 - INFO - Pattern search complete. 0 patterns found matches
+2025-09-20 16:59:42,078 - ERROR - No inline JSON patterns found in page
+2025-09-20 16:59:42,079 - INFO - This means the site doesn't use common JavaScript data patterns
+2025-09-20 16:59:42,079 - INFO - The site might use different variable names or load data via AJAX
